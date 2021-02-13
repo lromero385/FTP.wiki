@@ -2,6 +2,6 @@
 
 | ID | Requirement | Priority | Comment |
 | --- | --- | --- | --- |
-|1|Shop for groceries | High | None |
-|2|Checkout when done | High | None|
-|3|Redeem coupons | Low | |
+|1|User registers Public or Private Account | High | None |
+|2|Browse Recourses | High | None|
+|3|Save/Post/Share/Send resources | Low | |
