@@ -4,6 +4,6 @@
 
 [Non-Functional Requirements](https://github.com/lromero385/FTP/wiki/Non-Functional-Requirements)
 
-[Use-Case-Diagram](https://raw.githubusercontent.com/lromero385/FTP/main/pics/use-case-1.png)
+[Use-Case-Diagram](https://github.com/lromero385/FTP/wiki/Use-Case-Diagram)
 
 [Improved Use-Case-Diagram](https://github.com/lromero385/FTP/wiki/Improved-Use-Case-Diagram)
