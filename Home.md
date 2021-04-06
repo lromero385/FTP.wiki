@@ -5,3 +5,5 @@
 [Non-Functional Requirements](https://github.com/lromero385/FTP/wiki/Non-Functional-Requirements)
 
 [Use-Case-Diagram](https://raw.githubusercontent.com/lromero385/FTP/main/pics/Use-Case-Diagram.png)
+
+[Registration Sequence Diagram](https://raw.githubusercontent.com/lromero385/FTP/main/Register.png)
