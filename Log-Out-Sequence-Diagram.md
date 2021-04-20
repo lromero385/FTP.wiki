@@ -1,0 +1,1 @@
+[Log Out Sequence Diagram](https://raw.githubusercontent.com/lromero385/FTP/main/pics/Log%20Out.png)
