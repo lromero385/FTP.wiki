@@ -1,1 +1,0 @@
-[Search](https://raw.githubusercontent.com/lromero385/FTP/main/pics/Search.png)
