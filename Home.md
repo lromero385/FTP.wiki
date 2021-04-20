@@ -8,4 +8,4 @@
 
 [Registration Sequence Diagram](https://github.com/lromero385/FTP/wiki/Registration-Sequence-Diagram)
 
-[Login Sequence Diagram](https://raw.githubusercontent.com/lromero385/FTP/main/Login.png)
+[Login Sequence Diagram](https://github.com/lromero385/FTP/wiki/Login-Sequence-Diagram)
