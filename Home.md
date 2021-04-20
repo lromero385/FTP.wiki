@@ -6,6 +6,6 @@
 
 [Use-Case-Diagram](https://raw.githubusercontent.com/lromero385/FTP/main/pics/Use-Case-Diagram.png)
 
-[Registration Sequence Diagram](https://https://github.com/lromero385/FTP/wiki/Registration-Sequence-Diagram)
+[Registration Sequence Diagram](https://raw.githubusercontent.com/lromero385/FTP/main/pics/RegisterAccount.png)
 
 [Login Sequence Diagram](https://raw.githubusercontent.com/lromero385/FTP/main/Login.png)
