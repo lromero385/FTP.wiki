@@ -1,1 +1,1 @@
-![Search Sequence Diagram](https://raw.githubusercontent.com/lromero385/FTP/main/pics/SearchUpdated.png)
+![Search Sequence Diagram](https://raw.githubusercontent.com/lromero385/FTP/main/pics/Search%20Updated.png)
