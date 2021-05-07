@@ -13,3 +13,5 @@
 [Search Sequence Diagram](https://github.com/lromero385/FTP/wiki/Search-Sequence-Diagram)
 
 [Log Out Sequence Diagram](https://github.com/lromero385/FTP/wiki/Log-Out-Sequence-Diagram)
+
+[Save Resource Sequence Diagram](https://github.com/lromero385/FTP/wiki/Save-Resource-Sequence-Diagram)
