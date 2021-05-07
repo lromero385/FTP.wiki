@@ -1,2 +1,2 @@
 # Save Resource
-![](https://raw.githubusercontent.com/lromero385/FTP/main/pics/SavedResources.png)
+![Save Resource](https://raw.githubusercontent.com/lromero385/FTP/main/pics/SavedResources.png)
