@@ -18,6 +18,6 @@
 
 [Post Resource Sequence Diagram](https://github.com/lromero385/FTP/wiki/Post-Resource-Sequence-Diagram)
 
-[Share Resources Sequence Diagram](https://raw.githubusercontent.com/lromero385/FTP/main/pics/ShareResources.png)
+[Share Resources Sequence Diagram](https://github.com/lromero385/FTP/wiki/Share-Resources-Sequence-Diagram)
 
 [Log Out Sequence Diagram](https://github.com/lromero385/FTP/wiki/Log-Out-Sequence-Diagram)
