@@ -12,8 +12,6 @@
 
 [Search Sequence Diagram](https://github.com/lromero385/FTP/wiki/Search-Sequence-Diagram)
 
-[Log Out Sequence Diagram](https://github.com/lromero385/FTP/wiki/Log-Out-Sequence-Diagram)
-
 [Save Resource Sequence Diagram](https://github.com/lromero385/FTP/wiki/Save-Resource-Sequence-Diagram)
 
 [View Other Users' Resources Sequence Diagram](https://github.com/lromero385/FTP/wiki/View-Other-Users'-Resources)
@@ -21,3 +19,5 @@
 [Post Resource Sequence Diagram](https://github.com/lromero385/FTP/wiki/Post-Resource-Sequence-Diagram)
 
 [Share Resources Sequence Diagram](https://raw.githubusercontent.com/lromero385/FTP/main/pics/ShareResources.png)
+
+[Log Out Sequence Diagram](https://github.com/lromero385/FTP/wiki/Log-Out-Sequence-Diagram)
