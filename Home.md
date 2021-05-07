@@ -19,3 +19,5 @@
 [View Other Users' Resources Sequence Diagram](https://github.com/lromero385/FTP/wiki/View-Other-Users'-Resources)
 
 [Post Resource Sequence Diagram](https://github.com/lromero385/FTP/wiki/Post-Resource-Sequence-Diagram)
+
+[Share Resources Sequence Diagram](https://raw.githubusercontent.com/lromero385/FTP/main/pics/ShareResources.png)
