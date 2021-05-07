@@ -1,0 +1,1 @@
+# ![Post Resource Sequence Diagram](https://raw.githubusercontent.com/lromero385/FTP/main/pics/PostResource.png)
